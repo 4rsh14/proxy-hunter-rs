@@ -1,0 +1,13 @@
+# mixed-format sample for parser/export smoke tests
+127.0.0.1:1010
+http://127.0.0.1:1011
+socks5://127.0.0.1:1012
+socks4://127.0.0.1:1013
+vless://550e8400-e29b-41d4-a716-446655440000@127.0.0.1:443?encryption=none&security=tls
+trojan://hunter2@127.0.0.1:8443
+ss://YWVzLTI1Ni1nY206cGFzc3dvcmQ@127.0.0.1:8388
+hy2://pass@127.0.0.1:8443
+tuic://00000000-0000-0000-0000-000000000000:pass@127.0.0.1:443
+mtproto://7f3a9e@127.0.0.1:443
+not a proxy line
+1.2.3.4:notaport

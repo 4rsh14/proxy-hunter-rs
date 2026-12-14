@@ -1,0 +1,23 @@
+[package]
+name = "proxy-hunter-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Core library: collect proxies from public lists, dedupe, ping, classify, probe"
+
+[dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "time", "sync", "macros", "fs", "process"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "socks", "stream"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+futures-util = "0.3"
+url = "2"
+thiserror = "2"
+anyhow = "1"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }

@@ -1,0 +1,12 @@
+[package]
+name = "proxy-hunter-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "proxy-hunter server frontend (stdlib-only HTTP, tiny web UI)"
+
+[dependencies]
+proxy-hunter-core = { path = "../core" }
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "time", "sync", "macros", "signal"] }
+serde_json = "1"
