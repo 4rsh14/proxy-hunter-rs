@@ -413,7 +413,10 @@ const INDEX_HTML: &str = r##"<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Proxy Hunter</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="proxy-hunter-rs local web interface: scan, ping and probe proxies, then download the export.">
+<meta name="theme-color" content="#0e1217">
+<title>Proxy Hunter · local web UI</title>
 <style>
 :root{--bg:#0e1217;--panel:#151a21;--panel2:#0f141a;--border:#303947;--text:#ecf1f7;--dim:#a0b0c0;--cyan:#42ddf4;--green:#5be59b;--red:#ff8768;--amber:#ffc353;--purple:#d795ff}
 *{box-sizing:border-box}

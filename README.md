@@ -1,5 +1,7 @@
 # proxy-hunter-rs
 
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue)](./LICENSE) [![language: Rust](https://img.shields.io/badge/language-Rust-orange)](https://www.rust-lang.org/) [![platform: Linux · macOS · Windows](https://img.shields.io/badge/platform-Linux%20%C2%B7%20macOS%20%C2%B7%20Windows-lightgrey)](#build--test) [![project page](https://img.shields.io/badge/website-4rsh14.github.io%2Fproxy--hunter-42ddf4)](https://4rsh14.github.io/proxy-hunter/)
+
 **Collect proxies from public lists all over the internet → remove duplicates → ping each host with the packet count *you* choose → keep only the ones that answered (lowest ping first) → probe through them to *your* test domains and flag the 403s.**
 
 Built in Rust by **Arshia (4rsh14)**. One tested core library, four frontends:
@@ -11,7 +13,7 @@ Built in Rust by **Arshia (4rsh14)**. One tested core library, four frontends:
 | CLI | `proxy-hunter-cli` | `proxy-hunter` | `cargo run -p proxy-hunter-cli --release` |
 | Web server (local page) | `proxy-hunter-server` | `proxy-hunter-server` | `cargo run -p proxy-hunter-server --release` → http://127.0.0.1:8787 |
 
-Project page: https://4rsh14.github.io/proxy-hunter/
+Project page: https://4rsh14.github.io/proxy-hunter/ · Repo: https://github.com/4rsh14/proxy-hunter-rs · Author: https://4rsh14.github.io/
 
 ## Export format (exact)
 
